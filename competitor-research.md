@@ -614,7 +614,7 @@ Content was rephrased for compliance with licensing restrictions.
 The business asked for three more sites to be reviewed as references: aimratejewels.com, udhrashexport.com and giva.co.
 
 - **aimratejewels.com** (read): a small manufacturer site with WhatsApp "Inquire Now" buttons, men's and women's collections, best sellers and new arrivals with "New" badges, and one design offered in several metals. It shows no certificates, grades, gold or stone weights, filters, size guide or policies, and it uses terms the BIS rules ban ("lab-grown", "Real Gold").
-- **udhrashexport.com** and **giva.co**: could not be read (certificate errors on the connection). Nothing from them is verified.
+- **udhrashexport.com** and **giva.co**: could not be read (certificate errors on the connection). Nothing from them is verified. (Udhrash Export was read in Chrome on 9 December 2026; see the update below.)
 
 What the site took from the review: "New" badges, a New arrivals filter and a Ready to ship filter on the jewelry listing. What it did not take: any product, name, photo, price or wording. The site's catalog is original, and its terminology follows BIS IS 19469:2025.
 
@@ -626,6 +626,18 @@ The owner shared screenshots of Cygni Jewels (home and diamond listing) and Udhr
 - **Udhrash Export:** a Surat cutter and exporter, close to this business. Its listing has a search by stone number or report number, a grid or table switch, sliders for price and weight, a clarity slider, cards with measurements, depth and table, "Load more", a 4Cs section, and a dark call to action for custom sizes and matched pairs. Its home page has a trust strip under the hero, three paths (loose stones, jewelry, custom), a numbers section and an Instagram gallery. It uses "lab-grown".
 
 What the site took (layout and features only): the filter panel with everything in view, the stock and report number search, the measurement line on cards, the 4Cs section under the results and a payment methods row in the footer. Details are in `site-audit.md`. No products, names, photos, prices or wording were copied.
+
+## Update: Udhrash Export read in Chrome on 9 December 2026
+
+The plain fetch still fails on its certificate, but the site opens in Chrome. Home, diamonds, jewelry, about and contact were reviewed.
+
+- **Diamonds:** natural stones only, in categories (fancy color, salt and pepper, black, white, beads, cabochon, rough, unique and rare), "Certified", "Loose single" and "Loose parcel" tabs, a stone ID or GIA number search, grid and table views, shape, price, carat, color and clarity filters, price per carat and total on each card, "Load more", a 4Cs section and a "Need a specific carat, matching pair, or custom cut?" call to action.
+- **Jewelry:** 274 designs with a search box, category buttons with counts, shape and metal drop-downs, sorting, and "Available in N metals" on each card. Cards have "Add to bag".
+- **Site-wide:** a currency picker, a watchlist, sign-in and a cart, an Instagram gallery, a custom design process (selection, 3D CAD and wax, casting).
+- **Contact:** WhatsApp, phone and email, each with what it is for (videos and report PDFs; senior directors in IST hours; written requests and proforma invoices), offices listed by city, and an FAQ.
+- **Claims and wording:** "100% GIA & IGI certified", "lifetime setting warranty", "armored escrow", "4K 360° videos for all stones", "24x7", founders named with photos, "Lab Grown" in product names. A contact form showed a fixed "Message sent" reference.
+
+What the site took (features only): a jewelry search box, counts on the category buttons, gold color choices on cards and a purpose line for each contact channel. Waiting for the business: matched pairs, proforma invoices, parcels, fancy colors, Instagram. Not taken: their claims, wording, people, cart and checkout. Details in `site-audit.md`.
 
 ## Appendix: screenshots
 
