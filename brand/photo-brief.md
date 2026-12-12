@@ -30,7 +30,7 @@ The shot-by-shot guide, with example pictures for every angle and the tabletop s
 
 ## Sample product pictures (11 December 2026)
 
-Until real photos exist, every stone and jewelry design on the site shows a sample picture based on its own details, labeled "Sample picture" on the card and the page, with a note that it is not a photo of that stone or piece. They were made for the sample stock, so they stop matching when the stock Excel brings new stock numbers. To add real photos, name each file with the stock number or design code and run `node scripts/product-photos.mjs <folder>` in `website/web`: a real photo replaces the sample and the label goes away.
+Until real photos exist, every stone and jewelry design on the site shows a representative image based on its own details, labeled "Representative image" on the card and the page, with a note that it is not a photo of that stone or piece. They were made for the sample stock, so they stop matching when the stock Excel brings new stock numbers. To add real photos, name each file with the stock number or design code and run `node scripts/product-photos.mjs <folder>` in `website/web`: a real photo replaces the sample and the label goes away.
 
 ## If a stand-in picture is used
 
